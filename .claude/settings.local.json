@@ -1,0 +1,38 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(magick *)",
+      "mcp__resource-tool__resource_project_create",
+      "mcp__resource-tool__status",
+      "mcp__resource-tool__resource_project_load",
+      "mcp__resource-tool__resource_set",
+      "mcp__resource-tool__resource_create",
+      "mcp__resource-tool__resource_sprite_addframe",
+      "mcp__resource-tool__resource_sound_setfile",
+      "Bash(bash C:/devGMCode/GameWithClaude/black_to_alpha.sh C:/devGMCode/GameWithClaude/BaschurchTennis/Working/WordBaschurch.png)",
+      "Bash(bash C:/devGMCode/GameWithClaude/black_to_alpha.sh C:/devGMCode/GameWithClaude/BaschurchTennis/Working/WordTennis.png)",
+      "mcp__resource-tool__resource_room_layer_create",
+      "mcp__resource-tool__resource_room_asset_list",
+      "mcp__resource-tool__resource_get",
+      "mcp__resource-tool__resource_object_event_findorcreate",
+      "mcp__resource-tool__resource_list",
+      "mcp__resource-tool__resource_object_event_list",
+      "mcp__resource-tool__resource_types",
+      "mcp__resource-tool__resource_room_asset_create",
+      "mcp__resource-tool__resource_room_instance_create",
+      "mcp__resource-tool__resource_object_event_types",
+      "mcp__resource-tool__resource_room_layer_list",
+      "Bash(bash \"../black_to_alpha.sh\" \"Working/game_over.png\")",
+      "Bash(bash \"../black_to_alpha.sh\" \"Working/you_win.png\")",
+      "mcp__resource-tool__resource_object_event_delete",
+      "mcp__resource-tool__resource_script_getgmlfilepath"
+    ],
+    "deny": [
+      "Edit(*.yyp)"
+    ]
+  },
+  "enableAllProjectMcpServers": true,
+  "enabledMcpjsonServers": [
+    "resource-tool"
+  ]
+}

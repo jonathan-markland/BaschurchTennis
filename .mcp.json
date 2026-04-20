@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "resource-tool": {
+      "type": "stdio",
+      "command": "C:\\devGMCode\\ResourceTool\\Source\\bin\\Debug\\net8.0\\win-x64\\ResourceTool.exe",
+      "args": [
+        "mcp",
+		"logfile=C:\\devGMCode\\baschurch_log.txt"
+      ],
+      "env": {}
+    }
+  }
+}
